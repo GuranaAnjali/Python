@@ -1,0 +1,6 @@
+n=list(map(int,input("enter a input").split()))
+a=list(map(int,input("enter a input").split()))
+print(" ".join(map(str,n)))
+print(" ".join(map(str,a)))
+print(n)
+print(a)

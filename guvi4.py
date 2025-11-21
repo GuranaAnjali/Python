@@ -1,0 +1,7 @@
+n=list(map(int,input("enter a input")))
+a=list(map(int,input("enetr a input")))
+s=list(map(int,input("enter a input")))
+r=" ".join(map(str,n))
+v=" ".join(map(str,a))
+u=" ".join(map(str,s))
+print(r,v,u)
